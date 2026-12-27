@@ -86,11 +86,6 @@ No data leaves your devices. The laptop code is broadcast openly, so someone nea
 - Some phones restrict background scanning, so DND may react late
 - Priority mode still lets through calls and apps you allow in your DND settings
 
-## Download
-
-- [Android app (APK)](https://github.com/Santhosh0130/FocusSync/releases/latest/download/FocusSync.apk)
-- [Windows app (ZIP)](https://github.com/Santhosh0130/FocusSync/releases/latest/download/FocusBeacon-win-x64.zip)
-
 ## Roadmap ideas
 
 - Pairing by QR code
