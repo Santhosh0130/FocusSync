@@ -1,0 +1,10 @@
+bin/
+obj/
+.gradle/
+build/
+.idea/
+*.iml
+local.properties
+*.apk
+*.jks
+*.keystore
